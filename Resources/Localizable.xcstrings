@@ -1,0 +1,155 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@" : {
+
+    },
+    "Add \\(\\.$text) to \\(\\.$notebook)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Записать \\(\\.$text) в \\(\\.$notebook)"
+          }
+        }
+      }
+    },
+    "Add task" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Записать задачу"
+          }
+        }
+      }
+    },
+    "Add via notification" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Записать через уведомление"
+          }
+        }
+      }
+    },
+    "Asks for the task text right on the lock screen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спрашивает текст задачи прямо на экране блокировки"
+          }
+        }
+      }
+    },
+    "Asks for the text and adds a line without opening the app" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спрашивает текст и добавляет строку в тетрадку, не открывая приложение"
+          }
+        }
+      }
+    },
+    "Cross out task" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вычеркнуть задачу"
+          }
+        }
+      }
+    },
+    "Notebook" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тетрадка"
+          }
+        }
+      }
+    },
+    "Open the add sheet" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть окно добавления"
+          }
+        }
+      }
+    },
+    "Opens quick add for a notebook task" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открывает быстрое добавление задачи в тетрадку"
+          }
+        }
+      }
+    },
+    "Task" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Задача"
+          }
+        }
+      }
+    },
+    "Text" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Текст"
+          }
+        }
+      }
+    },
+    "What to write?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что записать?"
+          }
+        }
+      }
+    },
+    "Which notebook this widget shows" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Какую тетрадку показывает этот виджет"
+          }
+        }
+      }
+    },
+    "Аа" : {
+
+    }
+  },
+  "version" : "1.0"
+}

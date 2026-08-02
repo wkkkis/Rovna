@@ -1,0 +1,596 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D3CB4934B111A8BEB50068A /* TasksWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4864BE57CD5D6AFB439A3E6 /* TasksWidget.swift */; };
+		121D8541CB89C6FD21F50CEE /* NotebookTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = F60BA97113B8B0B1BA6E6DAC /* NotebookTheme.swift */; };
+		1610D8DC15AE8AF8D2531888 /* WidgetTaskRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC7DE684E1575011E867EAF /* WidgetTaskRow.swift */; };
+		17C3B4F2FC3FC5DB5CDEE945 /* TaskModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3C5BBFF15C6ABADCBF7C99 /* TaskModel.swift */; };
+		29106DAC2BBC41AA2665B5CD /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBE955B8388EACF1689332FF /* SettingsView.swift */; };
+		2A749134A5F6B8451714C9D1 /* WidgetTaskRow.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDC7DE684E1575011E867EAF /* WidgetTaskRow.swift */; };
+		342F0B877DA7501E6B1DFC7E /* WidgetConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10A56B0ECBCFF9B89D43CC33 /* WidgetConfiguration.swift */; };
+		3675E76B31D8447904D1DD7B /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DAC24530856FEA3AC480F139 /* Localizable.xcstrings */; };
+		42C1783F2667F0E8B260EAB9 /* RovnaWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C93D0F98829530E5159D91FD /* RovnaWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		467CD68B8D0F13BE2C12320E /* TaskGrouping.swift in Sources */ = {isa = PBXBuildFile; fileRef = D35FA398A2EB7699997210B4 /* TaskGrouping.swift */; };
+		4778FC8A9D0A010B0E4563D3 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DAC24530856FEA3AC480F139 /* Localizable.xcstrings */; };
+		4AC2E090FE98A4AE88EA6C07 /* WidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F61A8DD902675BA3FEEF0619 /* WidgetBundle.swift */; };
+		4BC0E0587558DC04717671B8 /* QuickAddView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F2070033A9BE2D2DF10AE12 /* QuickAddView.swift */; };
+		5A40C254C3E1B5491B031E4C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 9F81F8F76014E482F68EEA75 /* PrivacyInfo.xcprivacy */; };
+		5C24ED75C5A6DE0E7C566C85 /* RovnaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 443747F0FFB86255CA066949 /* RovnaApp.swift */; };
+		6BB736B7F6A6DD06C20AAF37 /* WidgetConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 10A56B0ECBCFF9B89D43CC33 /* WidgetConfiguration.swift */; };
+		78520A4265E2C2F1FF64B282 /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = E647F64C6B8D858312A37CCD /* Localization.swift */; };
+		788D105E884D53C1AB3A3B87 /* TaskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39AC9B13C5CCEB43A6E12731 /* TaskStore.swift */; };
+		7ABD6BB122555C3A6DEFBCAB /* SharedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE7E031298B38031DD7CF0A /* SharedStorage.swift */; };
+		8ADB1354DD463D21FD8D00CB /* TasksViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB7F65140E66992B171BA41 /* TasksViewModel.swift */; };
+		8B845F80D91AFAA1E20E5FEA /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FD459C2650E1E8DD2CDDA7A /* Theme.swift */; };
+		90FC07CDC1BF46F3CAB1CD65 /* AppShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079A315EFD086627CC9889C9 /* AppShortcuts.swift */; };
+		96D45DA1DC146DF2BFF7D130 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B1C089DB7CE06FD52A9FF09C /* Assets.xcassets */; };
+		98A39B0729237E2399230570 /* TaskIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDAB39BA61AA2E267C6FC28 /* TaskIntents.swift */; };
+		9F2F90A5FDA955AB907F9020 /* SearchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5755178D776D17478894AD05 /* SearchScreen.swift */; };
+		A06F328F497BC3E5CAD28988 /* TaskGrouping.swift in Sources */ = {isa = PBXBuildFile; fileRef = D35FA398A2EB7699997210B4 /* TaskGrouping.swift */; };
+		A49B87F1819BDAB47EBEBEC0 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 9F81F8F76014E482F68EEA75 /* PrivacyInfo.xcprivacy */; };
+		CB0BC4DED22D9BE9F0A27DB4 /* LockScreenTutorialView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A64819682FDEADF83A7307C2 /* LockScreenTutorialView.swift */; };
+		CD00DBD46889E65006F49D19 /* TaskIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDDAB39BA61AA2E267C6FC28 /* TaskIntents.swift */; };
+		D129350DCA9A80ED57312625 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB80DEAE2308032F4CA6AE4E /* ContentView.swift */; };
+		D7B0314E0725AEE0D9E838AB /* TaskModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E3C5BBFF15C6ABADCBF7C99 /* TaskModel.swift */; };
+		D7F4E94358825E62BC95CE5E /* LiquidGlass.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB68FCBB80E30983501E95B7 /* LiquidGlass.swift */; };
+		DCDF0DAAF376711EA2E92B08 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FD459C2650E1E8DD2CDDA7A /* Theme.swift */; };
+		DE54ECCF10EAD8693E785B9F /* Localization.swift in Sources */ = {isa = PBXBuildFile; fileRef = E647F64C6B8D858312A37CCD /* Localization.swift */; };
+		E91A6431A9B7AF38F79C9576 /* QuickAddControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB4EF077AEFDF53D07847E97 /* QuickAddControl.swift */; };
+		FAB7031D241F85273DF581C3 /* TaskStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 39AC9B13C5CCEB43A6E12731 /* TaskStore.swift */; };
+		FECE1DE63655DB0565B35A21 /* SharedStorage.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDE7E031298B38031DD7CF0A /* SharedStorage.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		33995CCF3C6A8F47D681E586 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E76B8299F57F8773C193B442 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4A7A2DDF9718382D70D39122;
+			remoteInfo = RovnaWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6E96C4207477546B93C3DDA7 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				42C1783F2667F0E8B260EAB9 /* RovnaWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		01F6BDD150512074C2FC8A84 /* Rovna.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Rovna.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		079A315EFD086627CC9889C9 /* AppShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShortcuts.swift; sourceTree = "<group>"; };
+		0FB7F65140E66992B171BA41 /* TasksViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksViewModel.swift; sourceTree = "<group>"; };
+		10A56B0ECBCFF9B89D43CC33 /* WidgetConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetConfiguration.swift; sourceTree = "<group>"; };
+		39AC9B13C5CCEB43A6E12731 /* TaskStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskStore.swift; sourceTree = "<group>"; };
+		3E3C5BBFF15C6ABADCBF7C99 /* TaskModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskModel.swift; sourceTree = "<group>"; };
+		443747F0FFB86255CA066949 /* RovnaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RovnaApp.swift; sourceTree = "<group>"; };
+		5755178D776D17478894AD05 /* SearchScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchScreen.swift; sourceTree = "<group>"; };
+		6F2070033A9BE2D2DF10AE12 /* QuickAddView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddView.swift; sourceTree = "<group>"; };
+		7BC077BEDF7AB25479EF219F /* App.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = App.entitlements; sourceTree = "<group>"; };
+		7FD459C2650E1E8DD2CDDA7A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		84C7AF590031EB445078ACBB /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "App-Info.plist"; sourceTree = "<group>"; };
+		9F81F8F76014E482F68EEA75 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A64819682FDEADF83A7307C2 /* LockScreenTutorialView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LockScreenTutorialView.swift; sourceTree = "<group>"; };
+		AB68FCBB80E30983501E95B7 /* LiquidGlass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidGlass.swift; sourceTree = "<group>"; };
+		B1C089DB7CE06FD52A9FF09C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		C4864BE57CD5D6AFB439A3E6 /* TasksWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TasksWidget.swift; sourceTree = "<group>"; };
+		C93D0F98829530E5159D91FD /* RovnaWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = RovnaWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		CB4EF077AEFDF53D07847E97 /* QuickAddControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddControl.swift; sourceTree = "<group>"; };
+		CBE955B8388EACF1689332FF /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CDE7E031298B38031DD7CF0A /* SharedStorage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharedStorage.swift; sourceTree = "<group>"; };
+		D35FA398A2EB7699997210B4 /* TaskGrouping.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskGrouping.swift; sourceTree = "<group>"; };
+		DAC24530856FEA3AC480F139 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		E647F64C6B8D858312A37CCD /* Localization.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Localization.swift; sourceTree = "<group>"; };
+		EB599F3D9C7150688393FACA /* Widgets-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Widgets-Info.plist"; sourceTree = "<group>"; };
+		EDC7DE684E1575011E867EAF /* WidgetTaskRow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetTaskRow.swift; sourceTree = "<group>"; };
+		EDDAB39BA61AA2E267C6FC28 /* TaskIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaskIntents.swift; sourceTree = "<group>"; };
+		F60BA97113B8B0B1BA6E6DAC /* NotebookTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookTheme.swift; sourceTree = "<group>"; };
+		F61A8DD902675BA3FEEF0619 /* WidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetBundle.swift; sourceTree = "<group>"; };
+		FB80DEAE2308032F4CA6AE4E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		4B11EE2F9B9EE43A98635F95 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				CB4EF077AEFDF53D07847E97 /* QuickAddControl.swift */,
+				C4864BE57CD5D6AFB439A3E6 /* TasksWidget.swift */,
+				F61A8DD902675BA3FEEF0619 /* WidgetBundle.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		4C22AEFE1475D80971AEA48B /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				84C7AF590031EB445078ACBB /* App-Info.plist */,
+				7BC077BEDF7AB25479EF219F /* App.entitlements */,
+				EB599F3D9C7150688393FACA /* Widgets-Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		4E5F5BAB51EB6D99103AA5D1 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				A10441326D40C1B68DBD6352 /* App */,
+				D93A040C00C4615C75EBB067 /* Shared */,
+				4B11EE2F9B9EE43A98635F95 /* Widgets */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		568C9E4F079F9B17451508BC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				01F6BDD150512074C2FC8A84 /* Rovna.app */,
+				C93D0F98829530E5159D91FD /* RovnaWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10441326D40C1B68DBD6352 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				079A315EFD086627CC9889C9 /* AppShortcuts.swift */,
+				FB80DEAE2308032F4CA6AE4E /* ContentView.swift */,
+				AB68FCBB80E30983501E95B7 /* LiquidGlass.swift */,
+				A64819682FDEADF83A7307C2 /* LockScreenTutorialView.swift */,
+				F60BA97113B8B0B1BA6E6DAC /* NotebookTheme.swift */,
+				6F2070033A9BE2D2DF10AE12 /* QuickAddView.swift */,
+				443747F0FFB86255CA066949 /* RovnaApp.swift */,
+				5755178D776D17478894AD05 /* SearchScreen.swift */,
+				CBE955B8388EACF1689332FF /* SettingsView.swift */,
+				0FB7F65140E66992B171BA41 /* TasksViewModel.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		AD6BAB7D0A6EFFF736F42F2C = {
+			isa = PBXGroup;
+			children = (
+				4C22AEFE1475D80971AEA48B /* Config */,
+				F89257AAD802711FCCAFA6E4 /* Resources */,
+				4E5F5BAB51EB6D99103AA5D1 /* Sources */,
+				568C9E4F079F9B17451508BC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D93A040C00C4615C75EBB067 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				E647F64C6B8D858312A37CCD /* Localization.swift */,
+				CDE7E031298B38031DD7CF0A /* SharedStorage.swift */,
+				D35FA398A2EB7699997210B4 /* TaskGrouping.swift */,
+				EDDAB39BA61AA2E267C6FC28 /* TaskIntents.swift */,
+				3E3C5BBFF15C6ABADCBF7C99 /* TaskModel.swift */,
+				39AC9B13C5CCEB43A6E12731 /* TaskStore.swift */,
+				7FD459C2650E1E8DD2CDDA7A /* Theme.swift */,
+				10A56B0ECBCFF9B89D43CC33 /* WidgetConfiguration.swift */,
+				EDC7DE684E1575011E867EAF /* WidgetTaskRow.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		F89257AAD802711FCCAFA6E4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B1C089DB7CE06FD52A9FF09C /* Assets.xcassets */,
+				DAC24530856FEA3AC480F139 /* Localizable.xcstrings */,
+				9F81F8F76014E482F68EEA75 /* PrivacyInfo.xcprivacy */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4A7A2DDF9718382D70D39122 /* RovnaWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B08F0DFD6467998E412FA131 /* Build configuration list for PBXNativeTarget "RovnaWidgets" */;
+			buildPhases = (
+				3222C9D4AE88A812014E7CB1 /* Sources */,
+				0440BF0DE03D78FD49B79C68 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RovnaWidgets;
+			packageProductDependencies = (
+			);
+			productName = RovnaWidgets;
+			productReference = C93D0F98829530E5159D91FD /* RovnaWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		592F7C7CFF848279BBB230E5 /* Rovna */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D46508E4D73F3388F1ECE5D /* Build configuration list for PBXNativeTarget "Rovna" */;
+			buildPhases = (
+				A6F58679E4B9F1E1477AF610 /* Sources */,
+				E12FECEFDD048C4AB4CB61FC /* Resources */,
+				6E96C4207477546B93C3DDA7 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EFBC8B8ACA3C27F95D9C8D1F /* PBXTargetDependency */,
+			);
+			name = Rovna;
+			packageProductDependencies = (
+			);
+			productName = Rovna;
+			productReference = 01F6BDD150512074C2FC8A84 /* Rovna.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E76B8299F57F8773C193B442 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					4A7A2DDF9718382D70D39122 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					592F7C7CFF848279BBB230E5 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 705905DCEC17401CD4226A8C /* Build configuration list for PBXProject "Rovna" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = AD6BAB7D0A6EFFF736F42F2C;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 568C9E4F079F9B17451508BC /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				592F7C7CFF848279BBB230E5 /* Rovna */,
+				4A7A2DDF9718382D70D39122 /* RovnaWidgets */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0440BF0DE03D78FD49B79C68 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3675E76B31D8447904D1DD7B /* Localizable.xcstrings in Resources */,
+				A49B87F1819BDAB47EBEBEC0 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E12FECEFDD048C4AB4CB61FC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				96D45DA1DC146DF2BFF7D130 /* Assets.xcassets in Resources */,
+				4778FC8A9D0A010B0E4563D3 /* Localizable.xcstrings in Resources */,
+				5A40C254C3E1B5491B031E4C /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3222C9D4AE88A812014E7CB1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				78520A4265E2C2F1FF64B282 /* Localization.swift in Sources */,
+				E91A6431A9B7AF38F79C9576 /* QuickAddControl.swift in Sources */,
+				FECE1DE63655DB0565B35A21 /* SharedStorage.swift in Sources */,
+				467CD68B8D0F13BE2C12320E /* TaskGrouping.swift in Sources */,
+				CD00DBD46889E65006F49D19 /* TaskIntents.swift in Sources */,
+				17C3B4F2FC3FC5DB5CDEE945 /* TaskModel.swift in Sources */,
+				788D105E884D53C1AB3A3B87 /* TaskStore.swift in Sources */,
+				0D3CB4934B111A8BEB50068A /* TasksWidget.swift in Sources */,
+				DCDF0DAAF376711EA2E92B08 /* Theme.swift in Sources */,
+				4AC2E090FE98A4AE88EA6C07 /* WidgetBundle.swift in Sources */,
+				6BB736B7F6A6DD06C20AAF37 /* WidgetConfiguration.swift in Sources */,
+				1610D8DC15AE8AF8D2531888 /* WidgetTaskRow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6F58679E4B9F1E1477AF610 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90FC07CDC1BF46F3CAB1CD65 /* AppShortcuts.swift in Sources */,
+				D129350DCA9A80ED57312625 /* ContentView.swift in Sources */,
+				D7F4E94358825E62BC95CE5E /* LiquidGlass.swift in Sources */,
+				DE54ECCF10EAD8693E785B9F /* Localization.swift in Sources */,
+				CB0BC4DED22D9BE9F0A27DB4 /* LockScreenTutorialView.swift in Sources */,
+				121D8541CB89C6FD21F50CEE /* NotebookTheme.swift in Sources */,
+				4BC0E0587558DC04717671B8 /* QuickAddView.swift in Sources */,
+				5C24ED75C5A6DE0E7C566C85 /* RovnaApp.swift in Sources */,
+				9F2F90A5FDA955AB907F9020 /* SearchScreen.swift in Sources */,
+				29106DAC2BBC41AA2665B5CD /* SettingsView.swift in Sources */,
+				7ABD6BB122555C3A6DEFBCAB /* SharedStorage.swift in Sources */,
+				A06F328F497BC3E5CAD28988 /* TaskGrouping.swift in Sources */,
+				98A39B0729237E2399230570 /* TaskIntents.swift in Sources */,
+				D7B0314E0725AEE0D9E838AB /* TaskModel.swift in Sources */,
+				FAB7031D241F85273DF581C3 /* TaskStore.swift in Sources */,
+				8ADB1354DD463D21FD8D00CB /* TasksViewModel.swift in Sources */,
+				8B845F80D91AFAA1E20E5FEA /* Theme.swift in Sources */,
+				342F0B877DA7501E6B1DFC7E /* WidgetConfiguration.swift in Sources */,
+				2A749134A5F6B8451714C9D1 /* WidgetTaskRow.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EFBC8B8ACA3C27F95D9C8D1F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4A7A2DDF9718382D70D39122 /* RovnaWidgets */;
+			targetProxy = 33995CCF3C6A8F47D681E586 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		05D646E65FD2C9F1F52C430E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wkkkis.rovna;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		60C26D2BBAB2671E84464A3D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		8601B794951FEC49916B5030 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wkkkis.rovna.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		D02CA964515528FB960A1E65 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				INFOPLIST_FILE = "Config/Widgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wkkkis.rovna.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		E853F7B6F32362205CFDC132 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_OPTIMIZATION = space;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEPLOYMENT_POSTPROCESSING = YES;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LLVM_LTO = YES;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRIP_INSTALLED_PRODUCT = YES;
+				STRIP_STYLE = all;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-Osize";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		ED97DE41FC530BB199E692C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/App.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/App-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.wkkkis.rovna;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D46508E4D73F3388F1ECE5D /* Build configuration list for PBXNativeTarget "Rovna" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ED97DE41FC530BB199E692C7 /* Debug */,
+				05D646E65FD2C9F1F52C430E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		705905DCEC17401CD4226A8C /* Build configuration list for PBXProject "Rovna" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				60C26D2BBAB2671E84464A3D /* Debug */,
+				E853F7B6F32362205CFDC132 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B08F0DFD6467998E412FA131 /* Build configuration list for PBXNativeTarget "RovnaWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D02CA964515528FB960A1E65 /* Debug */,
+				8601B794951FEC49916B5030 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E76B8299F57F8773C193B442 /* Project object */;
+}

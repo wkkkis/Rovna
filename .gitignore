@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Build output. The paths here are relative to this repository's root:
+# the previous version was copied from the parent repo and every rule
+# was prefixed with `mobile/`, so nothing matched and 160 MB of compiled
+# binaries and dSYM bundles went into the first commit.
+build/
+build-*/
+DerivedData/
+
+# Xcode per-user state: window layout, breakpoints, the local username.
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# The project file is generated from project.yml by XcodeGen.
+# Kept in the repo so the project opens without extra tooling; remove
+# this comment and the file if you would rather generate it every time.
+
+# Signing material must never be committed.
+*.mobileprovision
+*.p12
+*.cer
+*.certSigningRequest

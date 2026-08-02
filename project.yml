@@ -1,0 +1,75 @@
+name: Rovna
+options:
+  deploymentTarget:
+    iOS: '18.0'
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: '6.0'
+    SWIFT_STRICT_CONCURRENCY: minimal
+    CODE_SIGN_STYLE: Automatic
+    # Set your team here (or in Xcode → Signing) to run on a device.
+    DEVELOPMENT_TEAM: ''
+    CURRENT_PROJECT_VERSION: '1'
+    MARKETING_VERSION: '1.0.0'
+  configs:
+    # Release is what lands on a phone, so it is tuned for size: whole
+    # module optimisation for size, dead code stripped, symbols moved out
+    # to a dSYM instead of riding along in the binary.
+    Release:
+      SWIFT_OPTIMIZATION_LEVEL: '-Osize'
+      SWIFT_COMPILATION_MODE: wholemodule
+      GCC_OPTIMIZATION_LEVEL: s
+      DEPLOYMENT_POSTPROCESSING: YES
+      STRIP_INSTALLED_PRODUCT: YES
+      STRIP_STYLE: all
+      COPY_PHASE_STRIP: YES
+      DEAD_CODE_STRIPPING: YES
+      LLVM_LTO: YES
+      DEBUG_INFORMATION_FORMAT: dwarf-with-dsym
+      ENABLE_USER_SCRIPT_SANDBOXING: YES
+      ASSETCATALOG_COMPILER_OPTIMIZATION: space
+# Info.plists and entitlements are hand-maintained files under Config/,
+# referenced via build settings on purpose - XcodeGen's info/entitlements
+# generators would overwrite them.
+targets:
+  Rovna:
+    type: application
+    platform: iOS
+    sources:
+      - path: Sources/App
+      - path: Sources/Shared
+      - path: Resources/Assets.xcassets
+      - path: Resources/Localizable.xcstrings
+      - path: Resources/PrivacyInfo.xcprivacy
+      - path: Config/App-Info.plist
+        buildPhase: none
+      - path: Config/App.entitlements
+        buildPhase: none
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.wkkkis.rovna
+        INFOPLIST_FILE: Config/App-Info.plist
+        CODE_SIGN_ENTITLEMENTS: Config/App.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        TARGETED_DEVICE_FAMILY: '1'
+    dependencies:
+      - target: RovnaWidgets
+        embed: true
+  RovnaWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - path: Sources/Widgets
+      - path: Sources/Shared
+      - path: Resources/Localizable.xcstrings
+      - path: Resources/PrivacyInfo.xcprivacy
+      - path: Config/Widgets-Info.plist
+        buildPhase: none
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.wkkkis.rovna.widgets
+        INFOPLIST_FILE: Config/Widgets-Info.plist
+        CODE_SIGN_ENTITLEMENTS: Config/App.entitlements
+        TARGETED_DEVICE_FAMILY: '1'
+        SKIP_INSTALL: true
